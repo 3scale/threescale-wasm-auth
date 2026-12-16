@@ -1,4 +1,9 @@
 # Proxy-WASM Authorization extension using 3scale
+> [!WARNING]
+> **This product is deprecated and unsupported.**
+> It was deprecated on November 14th, 2024, and has been unsupported since June 30th, 2026.
+> This repository is archived and is no longer maintained. No further updates, bug fixes, or security patches will be provided.
+
 
 [![Build Status](https://github.com/3scale/threescale-wasm-auth/actions/workflows/ci.yaml/badge.svg)](https://github.com/3scale/threescale-wasm-auth/actions/workflows/CI/)
 [![Security audit](https://github.com/3scale/threescale-wasm-auth/actions/workflows/audit.yaml/badge.svg)](https://github.com/3scale/threescale-wasm-auth/actions/workflows/Dependencies/)
